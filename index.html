@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bookmark</title>
+<!--====== Link Font Family====== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&display=swap" rel="stylesheet">
+<!--====== Link Font Awesome====== -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!--====== Link Bootstrap-css====== -->
+ <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+<!--====== Link css====== -->
+<link rel="stylesheet" href="./assets/css/style.css">
+<link rel="stylesheet" href="./assets/css/media.css">
+</head>
+<body>
+
+<main class="main-padding">
+<div class="container  flex-column content-center">
+<h1 class="main-head ">Bookmarker</h1>
+<div class="bookmark-body w-100  flex-column content-center ">
+  <h2 class="h4">
+   <i class="fa-solid fa-bookmark"></i>
+   Bookmark your favorite sites
+   <i class="fa-solid fa-bookmark"></i>
+  </h2>
+<div class="form-input w-100 my-3 py-2">
+ <label id="nameofSite" for="bookmarkName" class="pb-2 fw-bold fs-6">
+<i class="fa-solid fa-book-bookmark pe-2"></i>Site Name</label>
+<input id="bookmarkName" type="text" placeholder="Bookmark Name"class="form-control w-100 ">
+</div>
+
+<div class="form-input w-100">
+ <label id="urlofSite" for="bookmarkURL" class="pb-2 fw-bold fs-6">
+ <i class="fa-solid fa-link pe-2"></i>Site URL</label>
+<input id="bookmarkURL" type="url" placeholder="Website URL"class="form-control w-100 ">
+</div>
+<button id="submitBtn" class="btn btn-submit px-5 mt-4" onclick="addSiteInfo()" type="submit" value="Submit" >Submit</button>
+</div>
+<table class="table mt-4 text-center bg-light">
+          <thead>
+            <th class="text-capitalize text-dark">index</th>
+            <th class="text-capitalize text-dark">Website Name</th>
+            <th class="text-capitalize text-dark">Visit</th>
+            <th class="text-capitalize text-dark">Delete</th>
+          </thead>
+          <tbody id="tableDetails"> </tbody>
+</table>
+</div>
+<!-- ==================================================================== -->
+<!-- alert -->
+  <div
+        class="box-info position-absolute start-0 top-0 w-100 h-100 content-center d-none">
+        <div class="box-conent bg-white p-4 rounded-2 shadow-lg">
+          <header
+            class="box-header w-100 d-flex justify-content-between align-items-center mb-4">
+            <div class="circles d-flex">
+              <span class= "rounded-circle me-2"style="--color:#f15f5d"></span>
+              <span class="rounded-circle me-2"style="--color:#febe2e"></span>
+              <span class="rounded-circle me-2"style="--color:#4db748"></span>
+            </div>
+            <button class="btn border-0" id="closeBtn">
+              <i class="fa-solid fa-xmark close fs-3"></i>
+            </button>
+          </header>
+          <p class="m-0 pb-2">
+            Site Name or Url is not valid, Please follow the rules below :
+          </p>
+          <ul class="directives list-unstyled m-0">
+            <li>
+            <i class="fa-regular fa-circle-right p-2 pt-3"></i>Site name must contain at least 3 characters
+            </li>
+            <li>
+            <i class="fa-regular fa-circle-right p-2  pt-3"></i>Site URL must be avalid one
+            </li>
+          </ul>
+        </div>
+      </div>
+</main>
+<!--====== Link Bootstrap-js====== -->
+<script src="./assets/js/bootstrap.bundle.min.js"></script>  
+<!-- main js -->
+ <script src="./assets/js/main.js"></script>    
+</body>
+</html>
